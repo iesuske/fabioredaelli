@@ -41,9 +41,9 @@ html,body{width:100%;height:100vh;height:100dvh;background-color:var(--cream);fo
     .landscape-text-container p{font-size:24px;line-height:1.25;white-space:nowrap}
 }
 
-/* iPad e tablet in orizzontale: riduce solo la scritta dell'avviso per farla entrare */
+/* iPad e tablet in orizzontale: centra il testo in verticale e mantiene la scala */
 @media screen and (min-width:933px) and (max-width:1366px) and (orientation:landscape){
-    #landscape-warning{padding-top:16vh}
+    #landscape-warning{justify-content:center;padding-top:0}
     .landscape-text-container{max-width:94vw;padding:0 16px}
     .landscape-text-container h2{font-size:clamp(42px,8vh,76px);line-height:1.15;margin-bottom:10px}
     .landscape-text-container p{font-size:clamp(18px,2.4vw,30px);line-height:1.25;white-space:nowrap}
