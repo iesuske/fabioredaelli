@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="it">
+<html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
@@ -36,14 +36,14 @@ html,body{width:100%;height:100vh;height:100dvh;background-color:var(--cream);fo
 
 /* Regola uniforme per iPhone e cellulari in orizzontale (landscape): stessa identica misura su Safari e Chrome */
 @media screen and (max-width:932px) and (orientation:landscape) and (hover:none){
-    #landscape-warning{justify-content:flex-start;padding-top:16vh}
+    #landscape-warning{justify-content:flex-start;padding-top:20vh}
     .landscape-text-container h2{font-size:48px;line-height:1.15;margin-bottom:8px}
     .landscape-text-container p{font-size:24px;line-height:1.25;white-space:nowrap}
 }
 
-/* iPad e tablet in orizzontale: centra il testo in verticale e mantiene la scala */
+/* iPad e tablet in orizzontale: allineato allo stesso punto verticale dell'iPhone mantenendo la scala */
 @media screen and (min-width:933px) and (max-width:1366px) and (orientation:landscape){
-    #landscape-warning{justify-content:center;padding-top:0}
+    #landscape-warning{justify-content:flex-start;padding-top:20vh}
     .landscape-text-container{max-width:94vw;padding:0 16px}
     .landscape-text-container h2{font-size:clamp(42px,8vh,76px);line-height:1.15;margin-bottom:10px}
     .landscape-text-container p{font-size:clamp(18px,2.4vw,30px);line-height:1.25;white-space:nowrap}
@@ -159,8 +159,8 @@ footer .footer-name{color:#000}
 
 <div id="landscape-warning">
     <div class="landscape-text-container">
-        <h2>Dispositivo orizzontale</h2>
-        <p>per la corretta visualizzazione del sito girare il dispositivo in verticale</p>
+        <h2>Landscape device</h2>
+        <p>for proper viewing of the site, please rotate the device to portrait</p>
     </div>
 </div>
 
