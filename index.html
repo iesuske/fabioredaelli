@@ -41,12 +41,12 @@ html,body{width:100%;height:100vh;height:100dvh;background-color:var(--cream);fo
     .landscape-text-container p{font-size:24px;line-height:1.25;white-space:nowrap}
 }
 
-/* iPad e tablet in orizzontale: allineato allo stesso punto verticale dell'iPhone mantenendo la scala */
+/* iPad e tablet in orizzontale: scende per mantenere proporzioni visive vicine all'iPhone */
 @media screen and (min-width:933px) and (max-width:1366px) and (orientation:landscape){
-    #landscape-warning{justify-content:flex-start;padding-top:20vh}
+    #landscape-warning{justify-content:center;padding-top:12vh}
     .landscape-text-container{max-width:94vw;padding:0 16px}
-    .landscape-text-container h2{font-size:clamp(42px,8vh,76px);line-height:1.15;margin-bottom:10px}
-    .landscape-text-container p{font-size:clamp(18px,2.4vw,30px);line-height:1.25;white-space:nowrap}
+    .landscape-text-container h2{font-size:clamp(48px,7.2vh,68px);line-height:1.15;margin-bottom:10px}
+    .landscape-text-container p{font-size:clamp(22px,2.5vw,28px);line-height:1.25;white-space:nowrap}
 }
 
 @media screen and (max-width:1366px) and (orientation:landscape) and (hover:none){#landscape-warning{display:flex}}
@@ -343,7 +343,7 @@ footer .footer-name{color:#000}
     ]);
 
     const worksImages = imgs('Works', [
-        'aka "Ago" from “Capitani e Bandiere”, Newton Compton',
+        '"Ago" from “Capitani e Bandiere”, Newton Compton',
         'Digital mockup for “Il Romanista”, 2026',
         'Sons of Rome from “Capitani e Bandiere”, 2016',
         '“Io Che Guardo Solo Te”, Enciclopedia Romanista',
